@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there
 My name is Lailatul Aisyah
 
 🧕 Full time mother<br>
